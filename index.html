@@ -1,11 +1,15 @@
+
 <!doctype html>
-<html lang="en"><head>
-<meta name="google-site-verification" content="4YiDw00FJav4IouVmM43-lSZeb4LbUQnzMgguMzqVms" /><meta charset="utf-8">
+<html lang="en">
+<head>
+<meta name="google-site-verification" content="4YiDw00FJav4IouVmM43-lSZeb4LbUQnzMgguMzqVms" />
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Asif Hussain — Graphic Designer & UI/UX Designer</title>
 <meta name="description" content="Asif Hussain is a Graphic Designer and UI/UX Designer in Rawalpindi, Pakistan with 4 years of experience in healthcare, SaaS, branding and digital product design.">
 <meta property="og:title" content="Asif Hussain — Graphic Designer & UI/UX Designer">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{--ink:#101010;--pan:#181818;--edge:#252525;--paper:#F7F7F5;--soft:#EDEDEB;--grey:#A5A5A5;--ind:#6C63FF;--org:#FF5A1F;--lime:#D8FF4F;--pink:#FF9EC4;--sky:#8FD3FF;--d:"Bricolage Grotesque",Arial,sans-serif;--b:"Instrument Sans",system-ui,sans-serif;--rail:4.5rem;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
@@ -91,7 +95,9 @@ footer{margin-left:var(--rail);padding:2rem clamp(1.25rem,5vw,5rem);background:v
 .acc{flex-direction:column;height:auto}.pn{flex:none!important;gap:1.5rem}.pn h3{writing-mode:horizontal-tb!important;transform:none!important;white-space:normal;font-size:1.8rem!important}.pn p{opacity:1;transform:none}.xh{grid-template-columns:2rem 1fr 2rem}.xh .dt{grid-column:2;text-align:left}.xh .pm{grid-column:3;grid-row:1}}
 @media(pointer:coarse){#cur{display:none}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
-</style></head><body>
+</style>
+</head>
+<body>
 <div id="ld"><div><b>ASIF HUSSAIN</b><i></i></div></div><div id="cur" aria-hidden="true"></div><img class="pv" id="pv" alt="" aria-hidden="true">
 <aside class="rail"><a class="mk" href="#home" aria-label="Asif Hussain, home">AH</a>
 <nav id="dots" aria-label="Main"><a href="#home" aria-label="Home"><i></i><span>HOME</span></a><a href="#about" aria-label="About"><i></i><span>ABOUT</span></a><a href="#expertise" aria-label="Expertise"><i></i><span>EXPERTISE</span></a><a href="#work" aria-label="Work"><i></i><span>WORK</span></a><a href="#experience" aria-label="Experience"><i></i><span>EXPERIENCE</span></a><a href="#contact" aria-label="Contact"><i></i><span>CONTACT</span></a></nav>
@@ -136,7 +142,7 @@ footer{margin-left:var(--rail);padding:2rem clamp(1.25rem,5vw,5rem);background:v
 <footer><span>© 2026 Asif Hussain</span><nav aria-label="Footer"><a href="#home">Home</a><a href="#about">About</a><a href="#expertise">Expertise</a><a href="#work">Work</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav></footer>
 <script>
 /* ===== EDIT HERE: all content and project data ===== */
-const CONFIG={email:""}; // set e.g. "you@example.com" to make the contact form open your mail app
+const CONFIG={email:""};
 /* PROJECTS: replace src:null with an image path/URL. ratio: "4/5"|"1/1"|"16/9"|"9/16". span = columns of 12 */
 const CATS=["All Projects","Social Media Posts","Presentation Slides","Dashboards","Mobile Apps","Websites","Logo Design","Thumbnail Design","Event Day Posts","Flyers","Brochures"];
 const BEHANCE="https://www.behance.net/asifhussain123";
@@ -185,7 +191,6 @@ const chips=a=>a.map(x=>`<span>${x}</span>`).join("");
 const go=()=>{$("#ld").classList.add("off");document.body.classList.add("go")};RM?go():setTimeout(go,1400);
 document.querySelectorAll("h1 .ln").forEach((l,n)=>{l.setAttribute("aria-hidden","true");l.innerHTML=[...l.dataset.s].map((c,i)=>`<span class="ch" style="--i:${i+n*4}">${c}</span>`).join("")});
 const clk=()=>$("#clk").textContent=new Date().toLocaleTimeString("en-GB",{timeZone:"Asia/Karachi",hour:"2-digit",minute:"2-digit"});clk();setInterval(clk,30000);
-$("#spec").innerHTML=chips(["Graphic Design","UI/UX Design","Healthcare Design","SaaS & Product Design","Dashboard Design","Branding"]);
 // expertise accordion
 const COL=[["var(--ind)","#fff"],["var(--org)"],["var(--lime)"],["var(--pink)"],["var(--sky)"],["var(--paper)"]];
 $("#acc").innerHTML=EXPERTISE.map((e,i)=>`<article class="pn ${i?"":"on"}" tabindex="0" style="background:${COL[i][0]};${COL[i][1]?"color:"+COL[i][1]:""}"><span class="mono">0${i+1}</span><h3>${e[0]}</h3><p>${e[1]}</p></article>`).join("");
@@ -204,12 +209,52 @@ $("#xl").onclick=e=>{const b=e.target.closest(".xh");if(!b)return;const o=b.getA
 const TC=["var(--ind)","var(--org)","var(--sky)","var(--pink)","var(--lime)","var(--paper)"];
 $("#tl2").innerHTML=TOOLS.map((t,i)=>`<div class="tool" style="background:${TC[i]};${i==0?"color:#fff":i==5?"border:2px solid var(--ink)":""}"><svg viewBox="0 0 24 24" aria-hidden="true">${t[1]}</svg>${t[0]}</div>`).join("");
 $("#sk1").innerHTML=chips(SK1);$("#sk2").innerHTML=chips(SK2);$("#ind").innerHTML=IND.map(x=>`<span>${x}</span>`).join("");
-// form
-$("#f").onsubmit=e=>{e.preventDefault();const f=e.target,st=$("#st"),v=n=>f[n].value.trim();
-if(!v("n")||!v("s")||!v("m")||!/^\S+@\S+\.\S+$/.test(v("e"))){st.textContent="Please fill in every field with a valid email address.";return}
-const body=`From: ${v("n")} <${v("e")}>\n\n${v("m")}`;
-if(CONFIG.email){location.href=`mailto:${CONFIG.email}?subject=${encodeURIComponent(v("s"))}&body=${encodeURIComponent(body)}`;st.textContent="Opening your mail app…"}
-else{(navigator.clipboard?navigator.clipboard.writeText(`Subject: ${v("s")}\n${body}`):Promise.reject()).then(()=>st.textContent="No email is set up yet, so your message was copied. Please send it on LinkedIn or Behance.",()=>st.textContent="No email is set up yet. Please reach out on LinkedIn or Behance.")}};
+
+// form — Formspree AJAX submission
+$("#f").onsubmit=async e=>{
+  e.preventDefault();
+
+  const f=e.target;
+  const st=$("#st");
+  const btn=f.querySelector('button[type="submit"]');
+  const v=n=>f[n].value.trim();
+
+  if(!v("n")||!v("s")||!v("m")||!/^\S+@\S+\.\S+$/.test(v("e"))){
+    st.textContent="Please fill in every field with a valid email address.";
+    return;
+  }
+
+  btn.disabled=true;
+  st.textContent="Sending your message...";
+
+  try{
+    const response=await fetch("https://formspree.io/f/xnpvnqjq",{
+      method:"POST",
+      headers:{
+        "Content-Type":"application/json",
+        "Accept":"application/json"
+      },
+      body:JSON.stringify({
+        name:v("n"),
+        email:v("e"),
+        subject:v("s"),
+        message:v("m")
+      })
+    });
+
+    if(response.ok){
+      st.textContent="Thank you! Your message has been sent successfully.";
+      f.reset();
+    }else{
+      st.textContent="Message could not be sent. Please try again.";
+    }
+  }catch(error){
+    st.textContent="Connection error. Please try again.";
+  }finally{
+    btn.disabled=false;
+  }
+};
+
 // nav
 $("#bur").onclick=()=>{const o=$("#ov").classList.toggle("open");$("#bur").setAttribute("aria-expanded",o);$("#bur").textContent=o?"CLOSE":"MENU"};$("#ov").onclick=()=>{$("#ov").classList.remove("open");$("#bur").textContent="MENU"};
 const dots=[...document.querySelectorAll("#dots a")],map={tools:"experience",industry:"experience",education:"experience"};
@@ -219,4 +264,6 @@ document.querySelectorAll("section").forEach(s=>nio.observe(s));
 if(!RM)addEventListener("scroll",()=>{const p=$("[data-p]"),b=p.getBoundingClientRect();p.style.translate=`0 ${(b.top-innerHeight/2)*-.07}px`},{passive:true});
 if(FINE&&!RM){const c=$("#cur");addEventListener("pointermove",e=>{c.style.transform=`translate(${e.clientX}px,${e.clientY}px)`;c.classList.toggle("big",!!e.target.closest("a,button,.pn"))});
 document.querySelectorAll(".mag").forEach(b=>{b.onpointermove=e=>{const r=b.getBoundingClientRect();b.style.transform=`translate(${(e.clientX-r.left-r.width/2)*.25}px,${(e.clientY-r.top-r.height/2)*.35}px)`};b.onpointerleave=()=>b.style.transform=""})}
-</script></body></html>
+</script>
+</body>
+</html>
