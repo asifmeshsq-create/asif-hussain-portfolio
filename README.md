@@ -16,3 +16,4 @@ Open `index.html` and look for the block that starts with `/* ===== EDIT HERE`.
 - **Project link:** every project opens `BEHANCE`. To send one project to its own Behance page, add `url:"https://www.behance.net/gallery/..."` to that project.
 - **Profile photo:** replace `assets/about.jpg` (4:5 portrait works best).
 - **Experience, skills, tools:** edit `JOBS`, `SK1`, `SK2`, `TOOLS` and `IND` in the same block.
+- Portfolio deployment update
